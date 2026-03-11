@@ -1,0 +1,10 @@
+nom_client,email,montant,date_achat,ville
+Jean Dupont,jean.dupont@example.com,150.5,2023-10-15,Paris
+Marie Martin,marie.martin@example.com,200.75,2023-11-02,Lyon
+Pierre Durand,pierre.durand@example.com,89.99,2023-09-20,Marseille
+Sophie Leroy,sophie.leroy@example.com,325.0,2023-12-10,Paris
+Jean Dupont,jean.dupont@example,150.5,2023-10-15,Paris
+Lucie Moreau,lucie.moreau@example.com,175.3,2023-11-25,Toulouse
+Thomas Lambert,thomas.lambert@example.com,450.0,2023-12-05,Bordeaux
+Cécile Petit,cecile.petit@example.com,99.99,2023-10-30,Lille
+Étienne Bernard,etienne.bernard@example.com,275.5,2023-11-18,Nantes
