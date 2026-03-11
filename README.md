@@ -15,5 +15,6 @@ Ce projet est un script Python conçu pour automatiser le traitement des donnée
 ## Installation
 1. Clonez ce dépôt :
    ```bash
-   git clone (https://github.com/kevinarlandis/automatisation-client)
+   git clone https://github.com/kevinarlandis/automatisation-client.git
+
 
